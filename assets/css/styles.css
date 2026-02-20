@@ -1,0 +1,283 @@
+/* assets/css/styles.css */
+/* Custom styles for Construction IMS */
+
+:root {
+    --primary-orange: #ff6b35;
+    --primary-blue: #004e89;
+    --secondary-grey: #6c757d;
+    --success-green: #28a745;
+    --danger-red: #dc3545;
+    --warning-yellow: #ffc107;
+    --light-bg: #f8f9fa;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--light-bg);
+}
+
+/* Login Page */
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-orange) 100%);
+}
+
+.login-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    padding: 40px;
+    max-width: 450px;
+    width: 100%;
+}
+
+.login-card h2 {
+    color: var(--primary-blue);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.login-card .subtitle {
+    color: var(--secondary-grey);
+    font-size: 0.95rem;
+    margin-bottom: 30px;
+}
+
+.btn-login {
+    background: var(--primary-orange);
+    border: none;
+    color: white;
+    padding: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.btn-login:hover {
+    background: #e55a2b;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255,107,53,0.3);
+}
+
+/* Dashboard Cards */
+.dashboard-header {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.stat-card {
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.stat-card .icon {
+    font-size: 3rem;
+    opacity: 0.8;
+}
+
+.stat-card .number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.stat-card .label {
+    color: var(--secondary-grey);
+    font-size: 0.95rem;
+}
+
+/* Action Tiles (Site Supervisor) */
+.action-tile {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 200px;
+}
+
+.action-tile:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.action-tile .icon {
+    font-size: 4rem;
+    margin-bottom: 15px;
+}
+
+.action-tile .title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--primary-blue);
+}
+
+.action-tile.orange .icon { color: var(--primary-orange); }
+.action-tile.blue .icon { color: var(--primary-blue); }
+.action-tile.green .icon { color: var(--success-green); }
+.action-tile.purple .icon { color: #6f42c1; }
+
+/* Priority Badges */
+.badge-priority-normal {
+    background-color: #6c757d;
+}
+
+.badge-priority-high {
+    background-color: var(--warning-yellow);
+    color: #000;
+}
+
+.badge-priority-urgent {
+    background-color: var(--danger-red);
+}
+
+/* Status Badges */
+.badge-active {
+    background-color: var(--success-green);
+}
+
+.badge-inactive {
+    background-color: var(--danger-red);
+}
+
+.badge-pending {
+    background-color: var(--warning-yellow);
+    color: #000;
+}
+
+.badge-approved {
+    background-color: var(--success-green);
+}
+
+/* Tables */
+.table-responsive {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.table thead {
+    background-color: var(--primary-blue);
+    color: white;
+}
+
+/* Buttons */
+.btn-primary-custom {
+    background: var(--primary-blue);
+    border: none;
+    color: white;
+}
+
+.btn-primary-custom:hover {
+    background: #003d6b;
+}
+
+.btn-orange {
+    background: var(--primary-orange);
+    border: none;
+    color: white;
+}
+
+.btn-orange:hover {
+    background: #e55a2b;
+}
+
+/* QR Scanner */
+#qr-reader {
+    border: 2px solid var(--primary-blue);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* File upload area */
+.upload-area {
+    border: 2px dashed var(--primary-blue);
+    border-radius: 10px;
+    padding: 40px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.upload-area:hover {
+    background-color: rgba(0,78,137,0.05);
+    border-color: var(--primary-orange);
+}
+
+.upload-area .icon {
+    font-size: 3rem;
+    color: var(--primary-blue);
+}
+
+/* Tabs */
+.nav-tabs .nav-link {
+    color: var(--secondary-grey);
+    border: none;
+    border-bottom: 3px solid transparent;
+}
+
+.nav-tabs .nav-link.active {
+    color: var(--primary-orange);
+    border-bottom: 3px solid var(--primary-orange);
+    background: transparent;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .action-tile {
+        min-height: 150px;
+        padding: 20px;
+    }
+    
+    .action-tile .icon {
+        font-size: 3rem;
+    }
+    
+    .action-tile .title {
+        font-size: 1.1rem;
+    }
+    
+    .stat-card .number {
+        font-size: 2rem;
+    }
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
